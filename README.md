@@ -4,6 +4,24 @@
 
 > **Disclaimer:** This dashboard is not affiliated with, endorsed by, or officially associated with OpenAI, RunPod, or the Parameter Golf competition organizers. It is solely an independent attempt by one participant to document, visualize, and analyze data from a public open-source competition. All data is sourced from publicly available GitHub pull requests. TTT legality classifications are our best interpretation of the current rules and may not be 100% accurate.
 
+<!-- current-status:start -->
+## Current status
+
+Last update applied: 2026-12-27.
+
+**Changed in this update**
+
+- Updated `.gitignore`.
+
+**Checked**
+
+- Scripts and manifest files parse.
+
+**Not checked**
+
+- Nothing was run.
+<!-- current-status:end -->
+
 ## Live Dashboard
 
 **[View the live dashboard →](https://nathanmaine.github.io/parameter-golf-experiment-lab/)**
